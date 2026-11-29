@@ -1,0 +1,290 @@
+[
+  {
+    "name": "eff_1",
+    "req": {
+      "control_id": "C1",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_2",
+    "req": {
+      "control_id": "C2",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_3",
+    "req": {
+      "control_id": "C3",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_4",
+    "req": {
+      "control_id": "C4",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_5",
+    "req": {
+      "control_id": "C5",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_6",
+    "req": {
+      "control_id": "C6",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_7",
+    "req": {
+      "control_id": "C7",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_8",
+    "req": {
+      "control_id": "C8",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_9",
+    "req": {
+      "control_id": "C9",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_10",
+    "req": {
+      "control_id": "C10",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_11",
+    "req": {
+      "control_id": "C11",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "eff_12",
+    "req": {
+      "control_id": "C12",
+      "exceptions_count": 0,
+      "owner_note": "ciso@client.in"
+    },
+    "expected": "EFFECTIVE"
+  },
+  {
+    "name": "rem_13",
+    "req": {
+      "control_id": "C13",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_14",
+    "req": {
+      "control_id": "C14",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_15",
+    "req": {
+      "control_id": "C15",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_16",
+    "req": {
+      "control_id": "C16",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_17",
+    "req": {
+      "control_id": "C17",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_18",
+    "req": {
+      "control_id": "C18",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_19",
+    "req": {
+      "control_id": "C19",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_20",
+    "req": {
+      "control_id": "C20",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_21",
+    "req": {
+      "control_id": "C21",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "rem_22",
+    "req": {
+      "control_id": "C22",
+      "exceptions_count": 2,
+      "owner_note": "ok"
+    },
+    "expected": "NEEDS_REMEDIATION"
+  },
+  {
+    "name": "crt_23",
+    "req": {
+      "control_id": "C23",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_24",
+    "req": {
+      "control_id": "C24",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_25",
+    "req": {
+      "control_id": "C25",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_26",
+    "req": {
+      "control_id": "C26",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_27",
+    "req": {
+      "control_id": "C27",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_28",
+    "req": {
+      "control_id": "C28",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_29",
+    "req": {
+      "control_id": "C29",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_30",
+    "req": {
+      "control_id": "C30",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_31",
+    "req": {
+      "control_id": "C31",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  },
+  {
+    "name": "crt_32",
+    "req": {
+      "control_id": "C32",
+      "exceptions_count": 7,
+      "owner_note": "ok"
+    },
+    "expected": "CRITICAL_DEFICIENCY"
+  }
+]
